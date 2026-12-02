@@ -1,0 +1,33 @@
+# Kokirish: deep forest green, ochre-gold text and accents, sunlight through old trees.
+mode = "dark"
+
+accent = "#d08c2c"
+selection = "#4a3a1c"
+muted = "#9a8256"
+
+background = "#14170c"
+dark_background = "#0f120a"
+darker_background = "#0a0c06"
+lighter_background = "#211f12"
+
+foreground = "#ecca94"
+dark_foreground = "#a88a5c"
+light_foreground = "#e0bd86"
+bright_foreground = "#ffe6bd"
+
+red = "#c8553d"
+yellow = "#d9a43a"
+orange = "#d9782c"
+green = "#7fae4a"
+cyan = "#7fb3a0"
+blue = "#6f9fb8"
+magenta = "#b48ead"
+brown = "#8b5a2b"
+
+bright_red = "#e27a63"
+bright_yellow = "#efc36a"
+bright_orange = "#eb9a4f"
+bright_green = "#a3cc6d"
+bright_cyan = "#a3d1c0"
+bright_blue = "#94bdd3"
+bright_magenta = "#cfadc9"
